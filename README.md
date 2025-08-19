@@ -11,7 +11,7 @@ A sophisticated AI-powered assistant that combines speech recognition, computer 
 - **Web Interface**: Clean, responsive Gradio-based UI with live video streaming
 - **Real-time Processing**: Continuous audio listening with immediate responses
 
-## 🏗️ Architecture
+## Architecture
 
 The project consists of several modular components:
 
@@ -35,7 +35,7 @@ The project consists of several modular components:
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/yourusername/AI_assistant_cursor.git
+   git clone https://github.com/Nirmal-36/AI-Assitant-using-langgraph.git
    cd AI_assistant_cursor
    ```
 
@@ -149,7 +149,7 @@ Dora is configured to be:
 - Natural in presenting results
 - Direct in taking actions without asking for permission
 
-## 🚨 Troubleshooting
+## Troubleshooting
 
 ### Common Issues
 
