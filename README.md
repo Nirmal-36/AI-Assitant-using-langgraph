@@ -1,4 +1,4 @@
-# 🤖 AI Assistant Cursor
+# 🤖 AI Assistant
 
 A sophisticated AI-powered assistant that combines speech recognition, computer vision, and natural language processing to create an interactive, multimodal experience. Meet **Dora** - your witty, clever, and helpful AI companion that can see, hear, and respond naturally.
 
